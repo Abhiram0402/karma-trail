@@ -51,6 +51,6 @@
     "build": "vite build"
   },
   "dev": {
-    "subreddit": "karma_trail_test_dev"
+    "subreddit": "karmatrail_daily_dev"
   }
 }

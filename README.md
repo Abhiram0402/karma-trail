@@ -42,7 +42,7 @@ npx devvit install r/YourSubreddit   # creates today's post automatically on ins
 npm run launch           # submit for public review when ready
 ```
 
-> If `karma-trail` is already taken as an app name, change `name` in `devvit.json` and `package.json`.
+> The app is published as `karmatrail-daily` ([app page](https://developers.reddit.com/apps/karmatrail-daily)) and runs on [r/karmatrail](https://www.reddit.com/r/karmatrail).
 
 Mods also get a subreddit menu action, **"Karma Trail: post today's puzzle"**. It's idempotent, so it posts at most one puzzle per day.
 
