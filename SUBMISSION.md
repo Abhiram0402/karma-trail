@@ -27,7 +27,6 @@ Devvit Web (React 19, Tailwind 4, Vite) with a Hono server. Puzzles come from a 
 Weekly leagues, a Sunday "boss board" (7×7), and community-submitted grids.
 
 ## Links
-- Demo post: https://www.reddit.com/r/karmatrail/comments/1yapuc2/
+- Demo: https://www.reddit.com/r/karmatrail (a new puzzle post goes up daily at 00:00 UTC; the newest post is live and ranked, older posts are playable as practice)
 - Code: https://github.com/Abhiram0402/karma-trail (BSD-3-Clause)
 - App: https://developers.reddit.com/apps/karmatrail-daily
-- Subreddit: https://www.reddit.com/r/karmatrail
