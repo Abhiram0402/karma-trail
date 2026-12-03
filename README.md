@@ -31,7 +31,7 @@ Puzzles come from a seeded PRNG (`src/shared/puzzle.ts`), and the server checks 
 
 ## Run & deploy
 
-Requires Node 22+ and a Reddit account.
+Requires Node 22.6+ and a Reddit account.
 
 ```bash
 npm install
